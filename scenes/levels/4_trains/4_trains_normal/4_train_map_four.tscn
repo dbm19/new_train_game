@@ -1,0 +1,140 @@
+[gd_scene load_steps=37 format=4 uid="uid://cr1fwtyf4x8x8"]
+
+[ext_resource type="Script" path="res://scripts/game.gd" id="1_os7g4"]
+[ext_resource type="Texture2D" uid="uid://b6c311aw7je22" path="res://art_assets/Untitled_Artwork.png" id="2_d24kf"]
+[ext_resource type="Texture2D" uid="uid://cta048upofd5m" path="res://art_assets/horizontal_track.png" id="2_s5ea6"]
+[ext_resource type="Texture2D" uid="uid://bto3gaw2qnrdy" path="res://art_assets/back_button_shadow.png" id="3_feu7p"]
+[ext_resource type="PackedScene" uid="uid://bubficg50scye" path="res://scenes/down_right_junction.tscn" id="3_txj7v"]
+[ext_resource type="PackedScene" uid="uid://blckcooogvd6y" path="res://scenes/junctions/down_left_junction.tscn" id="4_bj342"]
+[ext_resource type="Script" path="res://scripts/back_button.gd" id="4_fmh6s"]
+[ext_resource type="PackedScene" uid="uid://cbhb5rqlqobs2" path="res://scenes/junctions/left_down_junction.tscn" id="5_cy7yv"]
+[ext_resource type="PackedScene" uid="uid://dexyaq8gdjgt6" path="res://scenes/junctions/left_up_junction.tscn" id="6_vsm0o"]
+[ext_resource type="PackedScene" uid="uid://dp6xpqxpo0fat" path="res://scenes/junctions/right_down_junction.tscn" id="7_ja5ab"]
+[ext_resource type="PackedScene" uid="uid://cmwuu1yq0cq8j" path="res://scenes/junctions/right_up_junction.tscn" id="8_fl88s"]
+[ext_resource type="PackedScene" uid="uid://bvng67bvd01sf" path="res://scenes/junctions/up_left_junction.tscn" id="9_xning"]
+[ext_resource type="PackedScene" uid="uid://g4rilokafyfj" path="res://scenes/junctions/up_right_junction.tscn" id="10_gyo35"]
+[ext_resource type="Texture2D" uid="uid://ibdm47vkoj4a" path="res://art_assets/green_tile.png" id="11_pwbrt"]
+[ext_resource type="Texture2D" uid="uid://bd3020v00awdm" path="res://art_assets/background_tile.png" id="12_f1a4d"]
+[ext_resource type="PackedScene" uid="uid://cokn71hbgsjcy" path="res://scenes/terminus/blue_terminus.tscn" id="13_j5ayf"]
+[ext_resource type="PackedScene" uid="uid://87tunir44fyr" path="res://scenes/terminus/red_terminus.tscn" id="14_10qnw"]
+[ext_resource type="PackedScene" uid="uid://cdy078uruvol1" path="res://scenes/terminus/green_terminus.tscn" id="15_isd6q"]
+[ext_resource type="PackedScene" uid="uid://b1qgf1s61ekaa" path="res://scenes/terminus/orange_terminus.tscn" id="16_4p02n"]
+[ext_resource type="PackedScene" uid="uid://cwnrrxck8acnw" path="res://scenes/terminus/purple_terminus.tscn" id="17_axloh"]
+[ext_resource type="PackedScene" uid="uid://d1moe2frr5ond" path="res://scenes/terminus/yellow_terminus.tscn" id="18_n4c0a"]
+[ext_resource type="PackedScene" uid="uid://b6k34rfau138b" path="res://scenes/terminus/pink_terminus.tscn" id="19_fcy6a"]
+[ext_resource type="PackedScene" uid="uid://c4c6jbq7i4fun" path="res://scenes/terminus/silver_terminus.tscn" id="20_vedul"]
+[ext_resource type="Texture2D" uid="uid://mcg0yqpa4vpk" path="res://art_assets/vertical_track.png" id="21_6qgsp"]
+[ext_resource type="PackedScene" uid="uid://6dcj0bbbo16b" path="res://scenes/spawn/spawn_left.tscn" id="22_8ni1r"]
+[ext_resource type="PackedScene" uid="uid://dg5a5horef5qv" path="res://scenes/spawn/spawn_down.tscn" id="23_6out4"]
+[ext_resource type="PackedScene" uid="uid://clo8svt730k7v" path="res://scenes/spawn/spawn_right.tscn" id="24_sjg80"]
+[ext_resource type="PackedScene" uid="uid://cdtyf440n5mf" path="res://scenes/spawn/spawn_up.tscn" id="25_nfrb4"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ynvvt"]
+texture = ExtResource("2_s5ea6")
+0:0/0 = 0
+
+[sub_resource type="TileSetScenesCollectionSource" id="TileSetScenesCollectionSource_wdv22"]
+scenes/1/scene = ExtResource("3_txj7v")
+scenes/3/scene = ExtResource("4_bj342")
+scenes/4/scene = ExtResource("5_cy7yv")
+scenes/5/scene = ExtResource("6_vsm0o")
+scenes/6/scene = ExtResource("7_ja5ab")
+scenes/7/scene = ExtResource("8_fl88s")
+scenes/8/scene = ExtResource("9_xning")
+scenes/9/scene = ExtResource("10_gyo35")
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_k677j"]
+texture = ExtResource("11_pwbrt")
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_xea50"]
+texture = ExtResource("12_f1a4d")
+0:0/0 = 0
+
+[sub_resource type="TileSetScenesCollectionSource" id="TileSetScenesCollectionSource_mrtgv"]
+scenes/1/scene = ExtResource("13_j5ayf")
+scenes/2/scene = ExtResource("14_10qnw")
+scenes/3/scene = ExtResource("15_isd6q")
+scenes/4/scene = ExtResource("16_4p02n")
+scenes/6/scene = ExtResource("17_axloh")
+scenes/7/scene = ExtResource("18_n4c0a")
+scenes/8/scene = ExtResource("19_fcy6a")
+scenes/9/scene = ExtResource("20_vedul")
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_5ofp7"]
+texture = ExtResource("21_6qgsp")
+0:0/0 = 0
+
+[sub_resource type="TileSetScenesCollectionSource" id="TileSetScenesCollectionSource_kf4yd"]
+scenes/1/scene = ExtResource("22_8ni1r")
+scenes/2/scene = ExtResource("23_6out4")
+scenes/3/scene = ExtResource("24_sjg80")
+scenes/4/scene = ExtResource("25_nfrb4")
+
+[sub_resource type="TileSet" id="TileSet_28vtv"]
+sources/1 = SubResource("TileSetScenesCollectionSource_wdv22")
+sources/2 = SubResource("TileSetAtlasSource_k677j")
+sources/3 = SubResource("TileSetAtlasSource_xea50")
+sources/4 = SubResource("TileSetScenesCollectionSource_mrtgv")
+sources/7 = SubResource("TileSetScenesCollectionSource_kf4yd")
+sources/0 = SubResource("TileSetAtlasSource_ynvvt")
+sources/5 = SubResource("TileSetAtlasSource_5ofp7")
+
+[node name="Game2" type="Node2D" groups=["4_train_map", "game"]]
+position = Vector2(960, 540)
+scale = Vector2(1.04251, 1.02653)
+script = ExtResource("1_os7g4")
+
+[node name="Track" type="TileMapLayer" parent="."]
+use_parent_material = true
+position = Vector2(-44.1243, -0.974182)
+scale = Vector2(4, 4)
+tile_map_data = PackedByteArray("AAAGAAAABwAAAAAAAQAFAAAAAAAAAAAAAAAEAAAAAQAAAAAABQAEAP//BQAAAAAAAAAEAPz/BAAAAAAAAQADAAAAAAAAAAAAAAABAAAAAAAAAAAAAAACAAEABQAAAAAAAAACAAIABAAAAAAABAACAAAAAQAAAAAABAAEAP7/AQAAAAAACQAFAP7/AAAAAAAAAAAEAP3/BQAAAAAAAAAAAAAABAAAAAAABgAGAP7/BAAAAAAABwA=")
+tile_set = SubResource("TileSet_28vtv")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+layer = -1
+
+[node name="Background" type="TextureRect" parent="CanvasLayer"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -314.0
+offset_top = -322.0
+offset_right = 154.0
+offset_bottom = 266.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_d24kf")
+metadata/_edit_use_anchors_ = true
+
+[node name="Back" type="Button" parent="CanvasLayer"]
+offset_left = 17.0
+offset_top = 20.0
+offset_right = 265.0
+offset_bottom = 176.0
+icon = ExtResource("3_feu7p")
+flat = true
+script = ExtResource("4_fmh6s")
+
+[node name="Timer" type="Timer" parent="."]
+wait_time = 2.0
+autostart = true
+
+[node name="Spawn" type="Node2D" parent="."]
+position = Vector2(371.219, 31.173)
+
+[connection signal="area_entered" from="Track/@Area2D@26314" to="Track/@Area2D@26314" method="_on_area_entered"]
+[connection signal="area_exited" from="Track/@Area2D@26314" to="Track/@Area2D@26314" method="_on_area_exited"]
+[connection signal="area_entered" from="Track/@Area2D@26315" to="Track/@Area2D@26315" method="_on_area_entered"]
+[connection signal="area_entered" from="Track/@Area2D@26316" to="Track/@Area2D@26316" method="_on_area_entered"]
+[connection signal="area_entered" from="Track/@Area2D@26317" to="Track/@Area2D@26317" method="_on_area_entered"]
+[connection signal="area_exited" from="Track/@Area2D@26317" to="Track/@Area2D@26317" method="_on_area_exited"]
+[connection signal="area_entered" from="Track/@Area2D@26318" to="Track/@Area2D@26318" method="_on_area_entered"]
+[connection signal="area_exited" from="Track/@Area2D@26318" to="Track/@Area2D@26318" method="_on_area_exited"]
+[connection signal="area_entered" from="Track/@Area2D@26319" to="Track/@Area2D@26319" method="_on_area_entered"]
+[connection signal="area_entered" from="Track/@Area2D@26320" to="Track/@Area2D@26320" method="_on_area_entered"]
+[connection signal="mouse_entered" from="CanvasLayer/Back" to="CanvasLayer/Back" method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="CanvasLayer/Back" to="CanvasLayer/Back" method="_on_mouse_exited"]
+[connection signal="pressed" from="CanvasLayer/Back" to="CanvasLayer/Back" method="_on_pressed"]
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

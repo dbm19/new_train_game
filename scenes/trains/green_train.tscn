@@ -1,0 +1,18 @@
+[gd_scene load_steps=3 format=3 uid="uid://cyret5fmgd63m"]
+
+[ext_resource type="Script" path="res://scripts/train.gd" id="1_7gb7s"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_kti70"]
+size = Vector2(10.25, 9)
+
+[node name="Area2D" type="Area2D" groups=["colour_train_green", "train_sprite"]]
+script = ExtResource("1_7gb7s")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0.125, 0)
+shape = SubResource("RectangleShape2D_kti70")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+scale = Vector2(2, 2)
+
+[connection signal="area_entered" from="." to="." method="_on_area_entered"]

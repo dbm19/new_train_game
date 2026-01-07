@@ -1,0 +1,131 @@
+[gd_scene load_steps=14 format=3 uid="uid://s8xjjh3gc0me"]
+
+[ext_resource type="Texture2D" uid="uid://b6c311aw7je22" path="res://art_assets/Untitled_Artwork.png" id="1_y0ad1"]
+[ext_resource type="Texture2D" uid="uid://klm00em3jojy" path="res://art_assets/number_of_trains.png" id="2_lmieb"]
+[ext_resource type="Texture2D" uid="uid://cw1k5sbh0463b" path="res://art_assets/4_trains.png" id="3_1j7l8"]
+[ext_resource type="Script" path="res://scripts/train_select_menu.gd" id="4_qxock"]
+[ext_resource type="Texture2D" uid="uid://hlk5m1asfsv5" path="res://art_assets/5_trains.png" id="5_qxdxm"]
+[ext_resource type="Texture2D" uid="uid://d0ud74wbn1pps" path="res://art_assets/6_trains.png" id="6_p7xyn"]
+[ext_resource type="Texture2D" uid="uid://bm78gjhg0j8ur" path="res://art_assets/7_trains.png" id="7_nk87g"]
+[ext_resource type="Texture2D" uid="uid://db13r50xq74e" path="res://art_assets/8_trains.png" id="8_j20p7"]
+[ext_resource type="Texture2D" uid="uid://cxmcqttcw2q60" path="res://art_assets/9_trains.png" id="9_j6wxv"]
+[ext_resource type="Texture2D" uid="uid://q5kwd8wyfm7h" path="res://art_assets/10_trains.png" id="10_dcj4q"]
+[ext_resource type="Texture2D" uid="uid://cem0yhmr10klv" path="res://art_assets/11_trains.png" id="11_gomwv"]
+[ext_resource type="Texture2D" uid="uid://bto3gaw2qnrdy" path="res://art_assets/back_button_shadow.png" id="12_nb5xa"]
+[ext_resource type="Script" path="res://scripts/back_button.gd" id="13_soiuy"]
+
+[node name="HardTrainSelect" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TextureRect" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -314.0
+offset_top = -322.0
+offset_right = 154.0
+offset_bottom = 266.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_y0ad1")
+
+[node name="MarginContainer" type="MarginContainer" parent="."]
+layout_mode = 0
+offset_left = 700.0
+offset_top = 21.0
+offset_right = 1220.0
+offset_bottom = 157.0
+
+[node name="TextureRect" type="TextureRect" parent="MarginContainer"]
+layout_mode = 2
+texture = ExtResource("2_lmieb")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="."]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 189.0
+offset_right = 1902.0
+offset_bottom = 1092.0
+alignment = 1
+
+[node name="VBoxContainer" type="VBoxContainer" parent="HBoxContainer"]
+layout_mode = 2
+
+[node name="4TrainsHard" type="Button" parent="HBoxContainer/VBoxContainer"]
+layout_mode = 2
+icon = ExtResource("3_1j7l8")
+flat = true
+script = ExtResource("4_qxock")
+
+[node name="5TrainsHard" type="Button" parent="HBoxContainer/VBoxContainer"]
+layout_mode = 2
+icon = ExtResource("5_qxdxm")
+flat = true
+script = ExtResource("4_qxock")
+
+[node name="6TrainsHard" type="Button" parent="HBoxContainer/VBoxContainer"]
+layout_mode = 2
+icon = ExtResource("6_p7xyn")
+flat = true
+script = ExtResource("4_qxock")
+
+[node name="7TrainsHard" type="Button" parent="HBoxContainer/VBoxContainer"]
+layout_mode = 2
+icon = ExtResource("7_nk87g")
+flat = true
+script = ExtResource("4_qxock")
+
+[node name="8TrainsHard" type="Button" parent="HBoxContainer/VBoxContainer"]
+layout_mode = 2
+icon = ExtResource("8_j20p7")
+flat = true
+script = ExtResource("4_qxock")
+
+[node name="9TrainsHard" type="Button" parent="HBoxContainer/VBoxContainer"]
+layout_mode = 2
+icon = ExtResource("9_j6wxv")
+flat = true
+script = ExtResource("4_qxock")
+
+[node name="VBoxContainer2" type="VBoxContainer" parent="HBoxContainer"]
+layout_mode = 2
+
+[node name="10TrainsHard" type="Button" parent="HBoxContainer/VBoxContainer2"]
+layout_mode = 2
+icon = ExtResource("10_dcj4q")
+flat = true
+script = ExtResource("4_qxock")
+
+[node name="11TrainsHard" type="Button" parent="HBoxContainer/VBoxContainer2"]
+layout_mode = 2
+icon = ExtResource("11_gomwv")
+flat = true
+script = ExtResource("4_qxock")
+
+[node name="Back" type="Button" parent="."]
+layout_mode = 0
+offset_left = 17.0
+offset_top = 20.0
+offset_right = 197.0
+offset_bottom = 136.0
+icon = ExtResource("12_nb5xa")
+flat = true
+script = ExtResource("13_soiuy")
+
+[connection signal="pressed" from="HBoxContainer/VBoxContainer/4TrainsHard" to="HBoxContainer/VBoxContainer/4TrainsHard" method="_on_pressed"]
+[connection signal="pressed" from="HBoxContainer/VBoxContainer/5TrainsHard" to="HBoxContainer/VBoxContainer/5TrainsHard" method="_on_pressed"]
+[connection signal="pressed" from="HBoxContainer/VBoxContainer/6TrainsHard" to="HBoxContainer/VBoxContainer/6TrainsHard" method="_on_pressed"]
+[connection signal="pressed" from="HBoxContainer/VBoxContainer/7TrainsHard" to="HBoxContainer/VBoxContainer/7TrainsHard" method="_on_pressed"]
+[connection signal="pressed" from="HBoxContainer/VBoxContainer/8TrainsHard" to="HBoxContainer/VBoxContainer/8TrainsHard" method="_on_pressed"]
+[connection signal="pressed" from="HBoxContainer/VBoxContainer/9TrainsHard" to="HBoxContainer/VBoxContainer/9TrainsHard" method="_on_pressed"]
+[connection signal="pressed" from="HBoxContainer/VBoxContainer2/10TrainsHard" to="HBoxContainer/VBoxContainer2/10TrainsHard" method="_on_pressed"]
+[connection signal="pressed" from="HBoxContainer/VBoxContainer2/11TrainsHard" to="HBoxContainer/VBoxContainer2/11TrainsHard" method="_on_pressed"]
+[connection signal="mouse_entered" from="Back" to="Back" method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="Back" to="Back" method="_on_mouse_exited"]
+[connection signal="pressed" from="Back" to="Back" method="_on_pressed"]

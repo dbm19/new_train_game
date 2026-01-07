@@ -1,0 +1,150 @@
+[gd_scene load_steps=39 format=4 uid="uid://ldwhimagb0da"]
+
+[ext_resource type="Script" path="res://scripts/game.gd" id="1_gjwbb"]
+[ext_resource type="Texture2D" uid="uid://b6c311aw7je22" path="res://art_assets/Untitled_Artwork.png" id="2_ugft1"]
+[ext_resource type="Texture2D" uid="uid://mcg0yqpa4vpk" path="res://art_assets/vertical_track.png" id="3_ntfa4"]
+[ext_resource type="PackedScene" uid="uid://bubficg50scye" path="res://scenes/down_right_junction.tscn" id="4_ny1as"]
+[ext_resource type="PackedScene" uid="uid://blckcooogvd6y" path="res://scenes/junctions/down_left_junction.tscn" id="5_m3pr6"]
+[ext_resource type="PackedScene" uid="uid://cbhb5rqlqobs2" path="res://scenes/junctions/left_down_junction.tscn" id="6_h4415"]
+[ext_resource type="PackedScene" uid="uid://dexyaq8gdjgt6" path="res://scenes/junctions/left_up_junction.tscn" id="7_c55cr"]
+[ext_resource type="PackedScene" uid="uid://dp6xpqxpo0fat" path="res://scenes/junctions/right_down_junction.tscn" id="8_kvote"]
+[ext_resource type="PackedScene" uid="uid://cmwuu1yq0cq8j" path="res://scenes/junctions/right_up_junction.tscn" id="9_8qs8l"]
+[ext_resource type="PackedScene" uid="uid://bvng67bvd01sf" path="res://scenes/junctions/up_left_junction.tscn" id="10_rslap"]
+[ext_resource type="PackedScene" uid="uid://g4rilokafyfj" path="res://scenes/junctions/up_right_junction.tscn" id="11_ul2b2"]
+[ext_resource type="PackedScene" uid="uid://cokn71hbgsjcy" path="res://scenes/terminus/blue_terminus.tscn" id="12_xog33"]
+[ext_resource type="PackedScene" uid="uid://87tunir44fyr" path="res://scenes/terminus/red_terminus.tscn" id="13_o05gh"]
+[ext_resource type="PackedScene" uid="uid://cdy078uruvol1" path="res://scenes/terminus/green_terminus.tscn" id="14_ubtig"]
+[ext_resource type="PackedScene" uid="uid://b1qgf1s61ekaa" path="res://scenes/terminus/orange_terminus.tscn" id="15_emexq"]
+[ext_resource type="PackedScene" uid="uid://cwnrrxck8acnw" path="res://scenes/terminus/purple_terminus.tscn" id="16_8f7f8"]
+[ext_resource type="PackedScene" uid="uid://d1moe2frr5ond" path="res://scenes/terminus/yellow_terminus.tscn" id="17_auj5u"]
+[ext_resource type="PackedScene" uid="uid://b6k34rfau138b" path="res://scenes/terminus/pink_terminus.tscn" id="18_lyj1o"]
+[ext_resource type="PackedScene" uid="uid://c4c6jbq7i4fun" path="res://scenes/terminus/silver_terminus.tscn" id="19_77iwp"]
+[ext_resource type="Texture2D" uid="uid://cta048upofd5m" path="res://art_assets/horizontal_track.png" id="20_q7hsp"]
+[ext_resource type="PackedScene" uid="uid://dgtiohs8p3jj6" path="res://scenes/tracks/down_left_track.tscn" id="21_god2b"]
+[ext_resource type="PackedScene" uid="uid://dilnr5nvr0il7" path="res://scenes/tracks/down_right_track.tscn" id="22_x04i6"]
+[ext_resource type="PackedScene" uid="uid://knlyn0faffvm" path="res://scenes/tracks/left_down_track.tscn" id="23_kenn5"]
+[ext_resource type="PackedScene" uid="uid://cbmnwo1epcc6q" path="res://scenes/tracks/left_up_track.tscn" id="24_jfjni"]
+[ext_resource type="PackedScene" uid="uid://c4u5tnp680vbe" path="res://scenes/tracks/right_down_track.tscn" id="25_svvwd"]
+[ext_resource type="PackedScene" uid="uid://c5688g2662rwc" path="res://scenes/tracks/right_up_track.tscn" id="26_q6bf1"]
+[ext_resource type="PackedScene" uid="uid://c7oeqx8spb6kq" path="res://scenes/tracks/up_left_track.tscn" id="27_mb1nm"]
+[ext_resource type="PackedScene" uid="uid://c2sim46mvre2w" path="res://scenes/tracks/up_right_track.tscn" id="28_gnjmf"]
+[ext_resource type="PackedScene" uid="uid://cdtyf440n5mf" path="res://scenes/spawn/spawn_up.tscn" id="29_bo85g"]
+[ext_resource type="Texture2D" uid="uid://bto3gaw2qnrdy" path="res://art_assets/back_button_shadow.png" id="30_8lmcf"]
+[ext_resource type="Script" path="res://scripts/back_button.gd" id="31_dlv47"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ro1x8"]
+texture = ExtResource("3_ntfa4")
+0:0/0 = 0
+
+[sub_resource type="TileSetScenesCollectionSource" id="TileSetScenesCollectionSource_wdv22"]
+resource_name = "Junctions"
+scenes/1/scene = ExtResource("4_ny1as")
+scenes/3/scene = ExtResource("5_m3pr6")
+scenes/4/scene = ExtResource("6_h4415")
+scenes/5/scene = ExtResource("7_c55cr")
+scenes/6/scene = ExtResource("8_kvote")
+scenes/7/scene = ExtResource("9_8qs8l")
+scenes/8/scene = ExtResource("10_rslap")
+scenes/9/scene = ExtResource("11_ul2b2")
+
+[sub_resource type="TileSetScenesCollectionSource" id="TileSetScenesCollectionSource_mrtgv"]
+resource_name = "Termini"
+scenes/1/scene = ExtResource("12_xog33")
+scenes/2/scene = ExtResource("13_o05gh")
+scenes/3/scene = ExtResource("14_ubtig")
+scenes/4/scene = ExtResource("15_emexq")
+scenes/6/scene = ExtResource("16_8f7f8")
+scenes/7/scene = ExtResource("17_auj5u")
+scenes/8/scene = ExtResource("18_lyj1o")
+scenes/9/scene = ExtResource("19_77iwp")
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_tx84g"]
+texture = ExtResource("20_q7hsp")
+0:0/0 = 0
+
+[sub_resource type="TileSetScenesCollectionSource" id="TileSetScenesCollectionSource_rp5n5"]
+resource_name = "Tracks"
+scenes/1/scene = ExtResource("21_god2b")
+scenes/2/scene = ExtResource("22_x04i6")
+scenes/3/scene = ExtResource("23_kenn5")
+scenes/4/scene = ExtResource("24_jfjni")
+scenes/5/scene = ExtResource("25_svvwd")
+scenes/6/scene = ExtResource("26_q6bf1")
+scenes/7/scene = ExtResource("27_mb1nm")
+scenes/8/scene = ExtResource("28_gnjmf")
+
+[sub_resource type="TileSetScenesCollectionSource" id="TileSetScenesCollectionSource_kf4yd"]
+resource_name = "Spawn"
+scenes/2/scene = ExtResource("29_bo85g")
+
+[sub_resource type="TileSet" id="TileSet_28vtv"]
+sources/1 = SubResource("TileSetScenesCollectionSource_wdv22")
+sources/4 = SubResource("TileSetScenesCollectionSource_mrtgv")
+sources/7 = SubResource("TileSetScenesCollectionSource_kf4yd")
+sources/0 = SubResource("TileSetAtlasSource_ro1x8")
+sources/5 = SubResource("TileSetAtlasSource_tx84g")
+sources/6 = SubResource("TileSetScenesCollectionSource_rp5n5")
+
+[node name="Game" type="Node2D" groups=["5_train_map"]]
+position = Vector2(960, 540)
+scale = Vector2(1.04251, 1.02653)
+script = ExtResource("1_gjwbb")
+
+[node name="Timer" type="Timer" parent="."]
+wait_time = 2.0
+autostart = true
+
+[node name="Spawn" type="Node2D" parent="."]
+position = Vector2(-1.91844, 354.593)
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+layer = -1
+
+[node name="Background" type="TextureRect" parent="CanvasLayer"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -314.0
+offset_top = -322.0
+offset_right = 154.0
+offset_bottom = 266.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_ugft1")
+metadata/_edit_use_anchors_ = true
+
+[node name="Back" type="Button" parent="CanvasLayer"]
+offset_left = 17.0
+offset_top = 20.0
+offset_right = 265.0
+offset_bottom = 176.0
+icon = ExtResource("30_8lmcf")
+flat = true
+script = ExtResource("31_dlv47")
+
+[node name="Track" type="TileMapLayer" parent="."]
+use_parent_material = true
+position = Vector2(-97.8408, -66.2426)
+scale = Vector2(4, 4)
+tile_map_data = PackedByteArray("AAABAAYABwAAAAAAAgABAAUAAAAAAAAAAAABAAQAAAAAAAAAAAABAAMAAQAAAAAACAABAAIABgAAAAAACAACAAIABQAAAAAAAAADAAIAAQAAAAAABwADAAEAAAAAAAAAAAAEAAIABQAAAAAAAAADAAAABgAAAAAABwABAAAABQAAAAAAAAACAAAAAQAAAAAABQACAP//AAAAAAAAAAAFAAIABAAAAAAABgACAP7/BAAAAAAACAAAAAMABQAAAAAAAAD//wMABAAAAAAAAQAAAAAAAQAAAAAABQAAAP//AAAAAAAAAAD//wAABQAAAAAAAAAAAP7/BAAAAAAABAD+/wAABAAAAAAABwA=")
+tile_set = SubResource("TileSet_28vtv")
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
+[connection signal="mouse_entered" from="CanvasLayer/Back" to="CanvasLayer/Back" method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="CanvasLayer/Back" to="CanvasLayer/Back" method="_on_mouse_exited"]
+[connection signal="pressed" from="CanvasLayer/Back" to="CanvasLayer/Back" method="_on_pressed"]
+[connection signal="area_entered" from="Track/Area2D" to="Track/Area2D" method="_on_area_entered"]
+[connection signal="area_exited" from="Track/Area2D" to="Track/Area2D" method="_on_area_exited"]
+[connection signal="area_entered" from="Track/UpRight" to="Track/UpRight" method="_on_area_entered"]
+[connection signal="area_entered" from="Track/@Area2D@41695" to="Track/@Area2D@41695" method="_on_area_entered"]
+[connection signal="area_exited" from="Track/@Area2D@41695" to="Track/@Area2D@41695" method="_on_area_exited"]
+[connection signal="area_entered" from="Track/UpLeft" to="Track/UpLeft" method="_on_area_entered"]
+[connection signal="area_entered" from="Track/@Area2D@41696" to="Track/@Area2D@41696" method="_on_area_entered"]
+[connection signal="area_exited" from="Track/@Area2D@41696" to="Track/@Area2D@41696" method="_on_area_exited"]
+[connection signal="area_entered" from="Track/@Area2D@41697" to="Track/@Area2D@41697" method="_on_area_entered"]
+[connection signal="area_entered" from="Track/@Area2D@41698" to="Track/@Area2D@41698" method="_on_area_entered"]
+[connection signal="area_entered" from="Track/@Area2D@41699" to="Track/@Area2D@41699" method="_on_area_entered"]
+[connection signal="area_entered" from="Track/@Area2D@41700" to="Track/@Area2D@41700" method="_on_area_entered"]
+[connection signal="area_exited" from="Track/@Area2D@41700" to="Track/@Area2D@41700" method="_on_area_exited"]
+[connection signal="area_entered" from="Track/@Area2D@41701" to="Track/@Area2D@41701" method="_on_area_entered"]
+[connection signal="area_entered" from="Track/@Area2D@41702" to="Track/@Area2D@41702" method="_on_area_entered"]
